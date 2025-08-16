@@ -1,0 +1,8 @@
+node_modules/
+build/
+.git/
+.gitignore
+.DS_Store
+.husky/
+.storybook/
+src/component/**/*.stories.tsx
