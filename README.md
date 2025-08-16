@@ -1,39 +1,62 @@
-# Bhatti_Amon_coding_assignment14
+# Amon Bhatti Portfolio
 
-This repository contains a portfolio website built with a custom React component library.
+A modern developer portfolio built with a **custom React component library** and styled using **styled-components**.  
+The application is fully containerized with Docker for easy deployment.
 
-## Getting Started
+---
 
-Follow these instructions to get the web application running on your local machine using Docker.
+## 🚀 Features
+- Custom-built reusable React components (Button, Card, Label, Text, HeroImage)
+- Styled with `styled-components` for modular and responsive design
+- Showcases real-world projects with tech stack details
+- Fully containerized for consistent deployment
 
-### Prerequisites
+---
 
-You need to have Docker installed on your system.
+## 📦 Getting Started
 
-### Running the Application
+Follow these instructions to run the portfolio locally using **Docker** or directly via **Node.js**.
 
-1.  **Clone the repository:**
-    ```bash
-    git clone [https://github.com/your-github-username/your-repo-name.git](https://github.com/your-github-username/your-repo-name.git)
-    cd your-repo-name
-    ```
-2.  **Build the Docker image:**
-    ```bash
-    docker build -t Bhatti_Amon_coding_assignment14 .
-    ```
-3.  **Run the Docker container:**
-    ```bash
-    docker run -d -p 5575:80 --name Bhatti_Amon_coding_assignment14 Bhatti_Amon_coding_assignment14
-    ```
-    - The `-p 5575:80` flag maps port **5575** on your computer to port 80 inside the container.
-    - The `--name` flag sets the required container name.
+### 1️⃣ Prerequisites
+- [Docker](https://docs.docker.com/get-docker/) installed on your system  
+- (Optional) [Node.js](https://nodejs.org/) installed if running without Docker
 
-4.  **Access the site:**
-    Open your web browser and navigate to `http://localhost:5575` or `http://127.0.0.1:5575`.
+---
 
-### Stopping the Container
+### 2️⃣ Running with Docker
 
-To stop and remove the container, run these commands:
+**Clone the repository:**
 ```bash
-docker stop Bhatti_Amon_coding_assignment14
-docker rm Bhatti_Amon_coding_assignment14
+git clone https://github.com/YOUR_GITHUB_USERNAME/amon-portfolio.git
+cd amon-portfolio
+Build the Docker image:
+
+docker build -t amon_portfolio .
+
+
+Run the container:
+
+docker run -d -p 5575:80 --name amon_portfolio amon_portfolio
+
+
+-p 5575:80 → Maps your local port 5575 to the container’s port 80
+
+--name amon_portfolio → Gives the container a friendly name
+
+Open in browser:
+
+http://localhost:5575
+
+3️⃣ Running Locally (Without Docker)
+
+Install dependencies:
+
+npm install
+
+
+Start development server:
+
+npm start
+
+
+Runs on http://localhost:3000 by default
